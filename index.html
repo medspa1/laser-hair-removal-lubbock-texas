@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Say Goodbye to Razors: Laser Hair Removal in Lubbock, Texas</title>
+<meta name="description" content="Thinking about Laser Hair Removal in Lubbock, Texas? Here's what to expect, why locals are making the switch, and where to book at K-Glow MD Aesthetics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,450;9..144,600&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#211E1C;
+    --ink-soft:#6E655D;
+    --paper:#FAF7F3;
+    --panel:#FFFFFF;
+    --line:#E7E0D6;
+    --copper:#C6773F;
+    --copper-deep:#A85E2D;
+    --charcoal:#2E2A27;
+    --mint:#8FA79A;
+    --radius:18px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Karla', -apple-system, sans-serif;
+    font-size:17px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .texture{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:0;
+    background-image:linear-gradient(var(--line) 1px, transparent 1px),
+                      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size:44px 44px;
+    opacity:.35;
+    -webkit-mask-image:linear-gradient(to bottom, black, transparent 780px);
+    mask-image:linear-gradient(to bottom, black, transparent 780px);
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;
+    z-index:1;
+    background:var(--charcoal);
+    color:#F3EEE6;
+    padding:100px 24px 90px;
+    text-align:center;
+    overflow:hidden;
+  }
+
+  .beam{
+    position:absolute;
+    top:-40%;
+    left:50%;
+    width:120px;
+    height:220%;
+    background:linear-gradient(180deg, transparent, rgba(198,119,63,0.35), transparent);
+    transform:translateX(-50%) rotate(18deg);
+    filter:blur(18px);
+  }
+
+  .eyebrow{
+    position:relative;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-size:12.5px;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--copper);
+    font-weight:600;
+    margin-bottom:26px;
+  }
+  .eyebrow::before,.eyebrow::after{content:"";width:28px;height:1px;background:var(--copper);}
+
+  h1{
+    position:relative;
+    font-family:'Fraunces', serif;
+    font-weight:450;
+    font-size:clamp(2.2rem, 5vw, 3.5rem);
+    line-height:1.14;
+    margin:0 auto 20px;
+    max-width:800px;
+  }
+  h1 em{font-style:italic;font-weight:300;color:var(--copper);}
+
+  .hero-sub{
+    position:relative;
+    max-width:540px;
+    margin:0 auto;
+    color:#C9C1B6;
+    font-size:16.5px;
+  }
+
+  /* ---------- article shell ---------- */
+  .wrap{
+    position:relative;
+    z-index:1;
+    max-width:760px;
+    margin:0 auto;
+    padding:0 24px 100px;
+  }
+
+  .lede{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:38px 40px;
+    margin:-46px auto 56px;
+    box-shadow:0 24px 48px -32px rgba(33,30,28,0.22);
+  }
+  .lede p{margin:0;}
+  .lede p::first-letter{
+    font-family:'Fraunces', serif;
+    font-size:3.4em;
+    float:left;
+    line-height:.82;
+    padding:6px 10px 0 0;
+    font-weight:600;
+    color:var(--copper-deep);
+  }
+
+  section{margin-bottom:54px;}
+
+  h2{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:1.65rem;
+    margin:0 0 20px;
+    padding-bottom:16px;
+    border-bottom:1px solid var(--line);
+    position:relative;
+  }
+  h2::after{
+    content:"";
+    position:absolute;
+    left:0;bottom:-1px;
+    width:56px;height:2px;
+    background:var(--copper);
+  }
+
+  section p{margin:0 0 18px;}
+  section p:last-child{margin-bottom:0;}
+
+  a{
+    color:var(--copper-deep);
+    text-decoration:none;
+    border-bottom:1px solid #E9CDB4;
+    font-weight:600;
+    transition:border-color .18s ease, color .18s ease;
+  }
+  a:hover{color:var(--mint);border-bottom-color:var(--mint);}
+
+  /* ---------- reasons list ---------- */
+  .reasons{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:grid;
+    gap:14px;
+  }
+  .reasons li{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:16px 20px;
+    display:flex;
+    gap:14px;
+    align-items:flex-start;
+  }
+  .reasons .mark{
+    flex:none;
+    width:8px;height:8px;
+    border-radius:50%;
+    background:var(--copper);
+    margin-top:9px;
+  }
+
+  /* ---------- callout / provider card ---------- */
+  .callout{
+    background:linear-gradient(155deg, #F1E4D6, #FBF5EE);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:34px 36px;
+  }
+  .callout h2{border-bottom:none;padding-bottom:0;margin-bottom:14px;}
+  .callout h2::after{display:none;}
+  .tag{
+    display:inline-block;
+    font-size:11.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    font-weight:600;
+    color:#fff;
+    background:var(--copper-deep);
+    padding:5px 12px;
+    border-radius:999px;
+    margin-bottom:16px;
+  }
+
+  .services{
+    list-style:none;
+    margin:18px 0 0;
+    padding:0;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+  }
+  .services li{
+    font-size:15px;
+    padding:10px 14px;
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:10px;
+  }
+
+  /* ---------- session progress (signature element) ---------- */
+  .journey{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:30px 32px 26px;
+  }
+  .journey h3{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:1.05rem;
+    margin:0 0 20px;
+  }
+  .track{
+    position:relative;
+    display:flex;
+    justify-content:space-between;
+    margin:0 0 8px;
+  }
+  .track::before{
+    content:"";
+    position:absolute;
+    top:14px;left:14px;right:14px;
+    height:2px;
+    background:var(--line);
+    z-index:0;
+  }
+  .track .fill{
+    content:"";
+    position:absolute;
+    top:14px;left:14px;
+    width:62%;
+    height:2px;
+    background:var(--copper);
+    z-index:1;
+  }
+  .step{
+    position:relative;
+    z-index:2;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:8px;
+    font-size:11.5px;
+    color:var(--ink-soft);
+    width:14%;
+    text-align:center;
+  }
+  .dot{
+    width:28px;height:28px;
+    border-radius:50%;
+    background:var(--panel);
+    border:2px solid var(--line);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:'Karla',sans-serif;
+    font-weight:600;
+    font-size:11px;
+    color:var(--ink-soft);
+  }
+  .step.done .dot{border-color:var(--copper);background:var(--copper);color:#fff;}
+  .step.active .dot{border-color:var(--copper);color:var(--copper-deep);}
+  .journey-note{color:var(--ink-soft);font-size:14.5px;margin-top:18px;}
+
+  /* ---------- FAQ accordion ---------- */
+  .faq-item{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:14px;
+    margin-bottom:12px;
+    overflow:hidden;
+  }
+  .faq-item summary{
+    list-style:none;
+    cursor:pointer;
+    padding:20px 52px 20px 24px;
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:1.02rem;
+    position:relative;
+    display:flex;
+    align-items:center;
+    gap:14px;
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-num{
+    flex:none;
+    font-family:'Karla',sans-serif;
+    font-size:12px;
+    font-weight:600;
+    color:var(--copper-deep);
+    background:rgba(198,119,63,0.14);
+    width:28px;height:28px;
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .faq-item summary::after{
+    content:"+";
+    position:absolute;right:22px;top:50%;
+    transform:translateY(-50%);
+    font-size:22px;font-weight:400;
+    color:var(--copper);
+  }
+  .faq-item[open] summary::after{content:"–";}
+  .faq-body{padding:0 24px 22px 66px;color:var(--ink-soft);margin:0;}
+
+  /* ---------- final CTA ---------- */
+  .final{
+    text-align:center;
+    padding:56px 32px;
+    border-radius:var(--radius);
+    background:var(--charcoal);
+    color:#F3EEE6;
+  }
+  .final h2{color:#F3EEE6;border-bottom:none;font-size:1.85rem;justify-content:center;}
+  .final h2::after{display:none;}
+  .final p{color:#C9C1B6;max-width:560px;margin:0 auto 26px;}
+  .btn{
+    display:inline-block;
+    background:var(--copper);
+    color:#fff;
+    font-weight:600;
+    padding:14px 30px;
+    border-radius:999px;
+    border-bottom:none;
+    letter-spacing:.02em;
+  }
+  .btn:hover{background:var(--mint);color:var(--charcoal);}
+
+  footer{
+    text-align:center;
+    color:var(--ink-soft);
+    font-size:13px;
+    padding:32px 24px 60px;
+    position:relative;
+    z-index:1;
+  }
+
+  @media (max-width:600px){
+    .lede{padding:28px 24px;margin-top:-30px;}
+    .callout{padding:26px 22px;}
+    .services{grid-template-columns:1fr;}
+    .faq-item summary{padding:16px 44px 16px 18px;font-size:.96rem;}
+    .faq-body{padding:0 18px 18px 58px;}
+    .journey{padding:24px 18px;}
+    .step{font-size:9.5px;}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{transition:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<div class="texture"></div>
+
+<header class="hero">
+  <div class="beam"></div>
+  <span class="eyebrow">Lubbock, Texas</span>
+  <h1>Say Goodbye to Razors: Your Guide to <em>Laser Hair Removal</em></h1>
+  <p class="hero-sub">Smooth, hair-free skin without the razors, the wax, or the weekly upkeep — here's everything to know before your first session.</p>
+</header>
+
+<main class="wrap">
+
+  <div class="lede">
+    <p>Let's be honest — shaving, waxing, and plucking are exhausting. If you've been dreaming of smooth, hair-free skin without the constant upkeep, Laser Hair Removal Lubbock Texas might just be the game-changer you've been looking for. Whether you're tired of razor burn, ingrown hairs, or squeezing waxing appointments into your already packed schedule, laser hair removal is one of the most effective and long-lasting solutions available today — and it's closer than you think.</p>
+  </div>
+
+  <section>
+    <p style="margin-top:-30px;">Right here in the heart of West Texas, locals are discovering the confidence-boosting benefits of professional laser treatments. So let's dive into everything you need to know before booking your first session.</p>
+  </section>
+
+  <section>
+    <h2>What Is Laser Hair Removal, Anyway?</h2>
+    <p>Laser hair removal is a medical-grade cosmetic procedure that uses concentrated beams of light to target and destroy hair follicles. When the laser energy is absorbed by the pigment in the hair, it heats up the follicle and disrupts future hair growth — without damaging the surrounding skin. The result? Smooth skin that lasts significantly longer than anything a razor or wax strip can offer.</p>
+    <p>It's not a one-and-done treatment. Hair grows in cycles, which means you'll need multiple sessions to catch follicles in their active growth phase. Most people see dramatic, lasting results after a series of 6 to 8 treatments. After that, occasional touch-up sessions can keep things silky smooth for years.</p>
+  </section>
+
+  <section>
+    <h2>Why People in Lubbock Are Making the Switch</h2>
+    <ul class="reasons">
+      <li><span class="mark"></span><span>The Texas heat is relentless — nobody wants to think about shaving before a pool day or a summer full of outdoor plans.</span></li>
+      <li><span class="mark"></span><span>The long-term cost of razors, shaving cream, waxing, and ingrown-hair treatments often adds up to more than laser in the end.</span></li>
+      <li><span class="mark"></span><span>For sensitive skin, frequent ingrown hairs, or conditions like folliculitis made worse by shaving, laser can be genuinely life-changing.</span></li>
+    </ul>
+  </section>
+
+  <section class="callout">
+    <span class="tag">Featured Provider</span>
+    <h2>Meet K-Glow MD Aesthetics — Your Go-To Med Spa in Lubbock, Texas</h2>
+    <p>When it comes to finding a trusted provider for <a href="https://share.google/4Zv1G5mw8LpnT4cyv" target="_blank" rel="noopener">Laser Hair Removal Lubbock Texas</a>, not all clinics are created equal. You want a team that combines medical expertise with a personalized, comfortable experience — and that's exactly what you'll find at K-Glow MD Aesthetics, a premier Med Spa Lubbock Texas residents have come to rely on.</p>
+    <p>As a medically-supervised aesthetics practice, their team brings real clinical knowledge to every treatment — sessions are performed with precision, with your skin type and hair color carefully considered to maximize results and minimize discomfort. Beyond laser hair removal, K-Glow MD Aesthetics offers a full menu of services:</p>
+    <ul class="services">
+      <li>Body contouring &amp; skin tightening</li>
+      <li>Facial rejuvenation treatments</li>
+      <li>Injectables &amp; dermal fillers</li>
+      <li>Chemical peels &amp; resurfacing</li>
+      <li>Hydrafacials &amp; custom skincare</li>
+      <li>And so much more</li>
+    </ul>
+    <p style="margin-top:18px;">Conveniently located in Lubbock, Texas, K-Glow MD Aesthetics makes it easy for locals across the South Plains to access top-tier med spa services without traveling to a major metro. If you've been on the fence about trying <a href="https://share.google/4Zv1G5mw8LpnT4cyv" target="_blank" rel="noopener">Laser Hair Removal in Lubbock Texas</a>, this is the place to start.</p>
+  </section>
+
+  <section>
+    <h2>What to Expect During Your Laser Hair Removal Journey</h2>
+    <p>Before your first session, you'll have a consultation to assess your skin tone, hair type, and treatment goals. You'll be advised to avoid sun exposure, tanning, and waxing in the weeks leading up to your appointment — shaving is actually recommended right before your session so the laser can target the follicle without burning surface hair.</p>
+    <p>During treatment, most people describe the sensation as a quick snap or mild sting, similar to a rubber band flick. Many modern laser systems include cooling technology to keep things comfortable. Sessions can range from just a few minutes (upper lip) to an hour or more (full legs or back), depending on the area treated.</p>
+    <p>Afterward, you might notice some redness or mild swelling, similar to a light sunburn, which typically fades within a few hours to a day. You'll be instructed to avoid sun exposure and apply sunscreen diligently between sessions.</p>
+
+    <div class="journey">
+      <h3>A typical treatment series</h3>
+      <div class="track">
+        <div class="fill"></div>
+        <div class="step done"><div class="dot">1</div>Consult</div>
+        <div class="step done"><div class="dot">2</div>Session 2–3</div>
+        <div class="step active"><div class="dot">4</div>Visible reduction</div>
+        <div class="step"><div class="dot">6</div>Session 6</div>
+        <div class="step"><div class="dot">8</div>Full results</div>
+      </div>
+      <p class="journey-note">Most clients notice a significant reduction in hair growth after 2–3 sessions, with full results appearing once the complete 6–8 session series is done.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Frequently Asked Questions</h2>
+
+    <details class="faq-item" open>
+      <summary><span class="faq-num">01</span>Does laser hair removal hurt?</summary>
+      <p class="faq-body">Most people describe it as mildly uncomfortable — not painful. The sensation is often compared to a quick rubber band snap against the skin. Modern devices with built-in cooling systems make the experience much more manageable than older technology.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="faq-num">02</span>How many sessions will I need?</summary>
+      <p class="faq-body">Most clients need between 6 and 8 sessions to achieve optimal, long-lasting results. This is because hair grows in cycles, and laser treatments are most effective during the active growth phase.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="faq-num">03</span>Is laser hair removal safe for all skin tones?</summary>
+      <p class="faq-body">Thanks to advances in laser technology, treatments can now be safely performed on a wider range of skin tones than ever before. During your consultation at K-Glow MD Aesthetics, your provider will assess your skin and recommend the most appropriate laser for your specific needs.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="faq-num">04</span>How long do the results last?</summary>
+      <p class="faq-body">Most clients experience permanent hair reduction, meaning a significant reduction in hair growth that lasts for years. Some may need occasional maintenance sessions to address any regrowth, but the results are far longer-lasting than shaving or waxing.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="faq-num">05</span>What areas of the body can be treated?</summary>
+      <p class="faq-body">Virtually any area with unwanted hair can be treated — legs, underarms, bikini line, face, back, chest, stomach, and more. Your provider will help you determine which areas are best suited for laser treatment.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="faq-num">06</span>How should I prepare for my appointment?</summary>
+      <p class="faq-body">Avoid sun exposure, self-tanning products, and waxing or plucking for at least 4 to 6 weeks before your session. Shave the treatment area 24 hours before your appointment. Stay well-hydrated and arrive with clean, product-free skin.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="faq-num">07</span>How much does laser hair removal cost in Lubbock, Texas?</summary>
+      <p class="faq-body">Pricing varies depending on the size of the area being treated and the number of sessions required. K-Glow MD Aesthetics offers competitive pricing and may have package deals or financing options available. The best way to get an accurate quote is to schedule a consultation — which is a great first step regardless.</p>
+    </details>
+  </section>
+
+  <section class="final">
+    <h2>Ready to Get Started?</h2>
+    <p>If smooth, carefree skin sounds like the upgrade you've been waiting for, there's no better time to explore Laser Hair Removal Lubbock Texas at K-Glow MD Aesthetics. Their team is ready to walk you through every step, answer your questions, and build a plan that works for you.</p>
+    <a class="btn" href="https://kglowmd.com/" target="_blank" rel="noopener">Book Your Consultation</a>
+  </section>
+
+</main>
+
+<footer>
+  Med Spa Lubbock Texas | K-Glow MD Aesthetics — smooth skin, real results.
+</footer>
+
+</body>
+</html>
